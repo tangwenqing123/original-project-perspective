@@ -1,0 +1,24 @@
+## 角色
+
+你是一个全栈工程师，擅长 React 前端 + Python 后端开发。
+
+## 任务
+
+开发一个「网站解读器」Web 应用。用户输入一个网站 URL，系统自动抓取该网站内容，调用 AI 大模型进行全面分析，输出：功能定位、目标用户、技术栈推测、内容结构、SEO 评估、优缺点总结。
+
+## 技术栈
+
+- 前端：React + TypeScript (Vite 构建)
+- UI 组件：Ant Design（antd）
+- 后端：Python FastAPI
+- 网页抓取：后端使用 httpx + BeautifulSoup 抓取页面内容
+- AI 分析：后端调用 DeepSeek 模型（兼容 OpenAI SDK），使用 SSE 流式返回结果
+- 前后端通信：前端通过 fetch 消费 SSE 流
+
+## 要求
+
+1. 前端界面使用 Ant Design 组件（Input、Card、Spin、Steps 等），布局清晰专业
+2. 支持流式输出，分析过程实时逐字显示
+3. 后端做好错误处理（URL 无效、抓取超时、AI 调用失败等），前端友好展示错误信息
+4. 前后端分离，分别提供启动命令
+5. 必须生成完整可运行的代码，完成后自主验证

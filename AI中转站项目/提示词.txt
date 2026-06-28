@@ -1,0 +1,25 @@
+## 角色
+你是一个全栈工程师，擅长 Node.js + Next.js + TypeScript 开发。
+
+## 任务
+开发一个叫 yupi-ai-relay 的网站，实现一个简易但完整的 AI 大模型 API 中转站，兼容 OpenAI API 格式，支持多模型路由。
+
+## 核心功能
+1. 对外暴露 `/v1/chat/completions` 接口，完全兼容 OpenAI Chat Completions API 格式，支持流式（SSE）和非流式响应，用户只需修改 base_url 和 api_key 即可接入
+2. 接入 3 个国产大模型：DeepSeek V4、智谱 GLM-5、通义千问 qwen-plus。支持用户指定 model 参数选择模型，也支持 auto 模式随机负载均衡
+3. 中转站自有 API Key 体系（sk-relay-xxx 格式），管理后台可创建/禁用/删除 Key，每个 Key 可设置余额上限
+4. 记录每次请求的 Token 消耗（prompt_tokens + completion_tokens），不同模型设置不同计费倍率，管理后台可查看调用日志和用量统计图表
+5. 定期检测各模型渠道可用性，请求失败自动重试到其他可用渠道，管理面板显示各渠道健康状态
+6. 管理面板包含仪表盘概览、渠道管理、Key 管理、调用日志，支持管理员密码登录
+
+## 技术栈
+- 框架：Next.js + TypeScript
+- 数据库：SQLite（通过 better-sqlite3，零配置）
+- 样式：使用 Shadcn UI 组件库
+- 图表：Recharts
+
+## 要求
+1. 页面参考 OpenRouter 官网风格，浅色主题，简洁大方接地气，使用 frontend-design 技能美化页面
+2. 开发前，先通过 Firecrawl 联网搜索确认 DeepSeek、智谱、通义千问最新的 API 格式，通过 Context7 查询 Next.js 最新文档
+3. 必须生成完整可运行的代码，每步完成后通过 webapp-testing 自主测试验证
+4. 环境变量通过 .env.local 配置各模型的 API Key

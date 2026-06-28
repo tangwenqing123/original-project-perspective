@@ -1,0 +1,23 @@
+## 角色
+
+你是一个前端全栈工程师，擅长 Next.js + TypeScript 开发。
+
+## 任务
+
+开发「程序员鱼皮」的个人网站，一个程序员 / 自媒体创作者的个人主页。
+
+包含以下模块：Hero 区（头像、一句话介绍、社交链接按钮）、关于我、技术栈展示、项目作品集（卡片式，支持分类筛选）、文章/视频动态（模拟数据）、联系方式 / Footer。
+
+## 技术栈
+
+- 框架：Next.js + TypeScript
+- UI 组件：Aceternity UI（从官网复制组件代码集成，如 Hero Highlight、Bento Grid、Card Hover Effect、Floating Navbar 等）
+- 动画：Framer Motion（Aceternity UI 内置依赖）
+
+## 要求
+
+1. 页面设计要现代、有科技感，深色主题为主，充分利用 Aceternity UI 的动画组件（如背景光效、卡片悬浮、文字渐显等）
+2. 响应式适配手机和桌面端
+3. 纯静态页面，数据用 JSON 文件或常量模拟
+4. 开发前，先联网搜索 Aceternity UI 官网查看可用组件列表和用法
+5. 必须生成完整可运行的代码，完成后自主验证
